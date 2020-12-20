@@ -56,3 +56,9 @@ Após a execução do programa, os saídas esperadas são:
 |data/hora|   .....   |   .....   |   .....   |   .....   |   .....   |
 |data/hora|   .....   |   .....   |   .....   |   .....   |   .....   |
 
+* Cada coluna representa os seguintes indicadores:
+  * **indicador-0:** Média Móvel Exponencial de 10 períodos
+  * **indicador-1:** Média Móvel Exponencial de 30 períodos
+  * **indicador-2:** Banda Superior - Bandas de Bollinger
+  * **indicador-3:** Média Móvel Simples - Bandas de Bollinger
+  * **indicador-4:** Banda Inferior - Bandas de Bollinger
