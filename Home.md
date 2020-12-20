@@ -41,7 +41,12 @@
 * É feito um teste para saber se os argumentos estão no formato indicado.
 * O banco de dados fornecido possui dados entre as datas 2012/01/01 e 2020/09/14. É feito um teste para saber se os argumentos estão dentro do período indicado.
 
+***
 
+### Resultados esperados
 
+Após a execução do programa, os saídas esperadas são:
+* Um arquivo `CSV` com o seguinte formato:
+|timestamp|indicador-0|indicador-1|indicador-2|indicador-3|indicador-4
 
 
