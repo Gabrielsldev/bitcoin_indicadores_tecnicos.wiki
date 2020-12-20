@@ -39,7 +39,9 @@
 * A aplicação aceita dois argumentos:
   * **Data de Início**, no formato `AAAA/MM/DD`.
   * **Data de Fim**, no formato `AAAA/MM/DD`.
+
 * É feito um teste para saber se os argumentos estão no formato indicado.
+
 * O banco de dados fornecido possui dados entre as datas 2012/01/01 e 2020/09/14. É feito um teste para saber se os argumentos estão dentro do período indicado.
 
 ***
@@ -72,5 +74,11 @@ Após a execução do programa, os saídas esperadas são:
 
 ### Implementação
 
+Inicialmente, o código foi feito no Jupyter Notebook, por ser uma ferramenta excelente para visualizar e manipular dados de maneira rápida e prática. O arquivo `.ipynp` pode ser encontrado no respositório.
+
 * Foi utilizado a biblioteca `Pandas` para a manipulação dos dados.
-* Foi utilizado a biblioteca `Plotly` para plotar os gráficos por ser versátil e de fácil uso para gráficos financeiros.
+
+* Foi utilizado a biblioteca `Plotly` para plotar os gráficos por ser versátil e de fácil uso para gráficos com dados financeiros.
+  * Outra ferramenta excelente para plotar gráficos OHLC é o mplfinance, mas o Plotly permite interação no Jupyter Notebook, fato que pesou na escolha.
+
+Após os devidos testes, foi 
