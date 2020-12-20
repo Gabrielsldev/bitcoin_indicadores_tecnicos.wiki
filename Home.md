@@ -1,7 +1,8 @@
-# Documentação Desafio-Smarttbot teste h1
+# **Documentação Desafio-Smarttbot**
 
-## Teste h2
+## Desafio Técnico para Desenvolvedor de Estratégias
 
-Aqui veremos o que acontece
+### Descrição
 
-### Teste h3
+* A aplicação calcula dois indicadores técnicos financeiros a partir de dados do Bitcoin.
+* 
