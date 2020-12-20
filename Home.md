@@ -14,11 +14,22 @@
 
 ### Instrunções de uso
 
-É necessário fazer o [download](https://www.kaggle.com/mczielinski/bitcoin-historical-data/data#coinbaseUSD_1-min_data_2014-12-01_to_2019-01-09.csv) do arquivo `bitstampUSD_1-min_data_2012-01-01_to_2020-09-14.csv`. O arquivo possui 280Mb, ou seja, ultrapassa os 100Mb permitidos pelo Github e por isso não está no repositório.
+* É necessário fazer o [download](https://www.kaggle.com/mczielinski/bitcoin-historical-data/data#coinbaseUSD_1-min_data_2014-12-01_to_2019-01-09.csv) do arquivo `bitstampUSD_1-min_data_2012-01-01_to_2020-09-14.csv`. O arquivo possui 280Mb, ou seja, ultrapassa os 100Mb permitidos pelo Github e por isso não está no repositório.
 
-Os pacotes necessários para a execução do programa encontram-se no aquivo [requirements.txt](https://github.com/Gabrielsldev/Desafio-Smarttbot/blob/main/requirements.txt) neste repositório.
+* Os pacotes necessários para a execução do programa encontram-se no aquivo [requirements.txt](https://github.com/Gabrielsldev/Desafio-Smarttbot/blob/main/requirements.txt) neste repositório. São eles: 
+`install==1.3.4`
+`kaleido==0.1.0`
+`numpy==1.19.4`
+`pandas==1.1.5`
+`plotly==4.14.1`
+`python-dateutil==2.8.1`
+`pytz==2020.4`
+`retrying==1.3.3`
+`six==1.15.0`
 
-O programa deve ser executado com parâmetros fornecidos através de argumentos em linha de comando.
+* O usuário deve criar um ambiente virtual e instalar os pacotes listados acima a fim de que seja possível executar o programa.
+
+* O programa deve ser executado com parâmetros fornecidos através de argumentos em linha de comando.
 
 
 
