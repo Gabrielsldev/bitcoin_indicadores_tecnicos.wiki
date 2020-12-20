@@ -77,8 +77,14 @@ Após a execução do programa, os saídas esperadas são:
 Inicialmente, o código foi feito no Jupyter Notebook, por ser uma ferramenta excelente para visualizar e manipular dados de maneira rápida e prática. O arquivo `.ipynp` pode ser encontrado no respositório.
 
 * Foi utilizado a biblioteca `Pandas` para a manipulação dos dados.
+  * Limpeza dos dados com a retirada de informações desnecessárias, diminuindo o tamanho do banco de dados e, consequentemente, aumentando a velicidade.
+  * Manipulação dos dados utilizando funções para calcular os indicadores necessários.
 
 * Foi utilizado a biblioteca `Plotly` para plotar os gráficos por ser versátil e de fácil uso para gráficos com dados financeiros.
   * Outra ferramenta excelente para plotar gráficos OHLC é o mplfinance, mas o Plotly permite interação no Jupyter Notebook, fato que pesou na escolha.
+  * O pacote `Kaleido` é utilizado pelo `Plotly` para exportar os gráficos como `PNG`.
 
-Foi utilizado o PyCharm para a criação do [arquivo](https://github.com/Gabrielsldev/Desafio-Smarttbot/blob/main/main.py) `main.py` que pode ser executado em linha de comando com os argumentos como parâmetros.
+Foi utilizado o PyCharm para a criação do [arquivo](https://github.com/Gabrielsldev/Desafio-Smarttbot/blob/main/main.py) `main.py` que pode ser executado em linha de comando com os argumentos como parâmetros, conforme explicado nas instruções de uso.
+
+* Foi utilizado _regular expressions_ para verificar se or argumentos estão no formato `AAAA/MM/DD` juntamente com _if statements_ para verificar se as datas escolhidas estão dentro do período fornecido pelo banco de dados.
+
