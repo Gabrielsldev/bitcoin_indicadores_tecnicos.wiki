@@ -2,7 +2,7 @@
 
 ## Desafio Técnico para Desenvolvedor de Estratégias
 
-**Conteúdo:**
+## **Conteúdo:**
 1. Descrição
 2. Instruções para uso local
 3. Decisões de implementação
