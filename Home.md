@@ -70,7 +70,11 @@ Após a execução do programa, os saídas esperadas são:
   * **indicador-2:** Banda Superior - Bandas de Bollinger
   * **indicador-3:** Média Móvel Simples - Bandas de Bollinger
   * **indicador-4:** Banda Inferior - Bandas de Bollinger
-####COLOCAR AS OUTRAS LEGENDAS
+  * **indicador-5:** Ichimoku - Tenkan Sen
+  * **indicador-6:** Ichimoku - Kijun Sen
+  * **indicador-7:** Ichimoku - Senkou Span A
+  * **indicador-8:** Ichimoku - Senkou Span
+  * **indicador-9:** Ichimoku - Chikou Span
 
 **Três arquivos** `PNG` **na pasta** `images` **com os gráficos de candlestick:**
   * Um com o indicador Médias Móveis Exponenciais.
