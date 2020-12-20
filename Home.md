@@ -100,7 +100,7 @@ Foi utilizado o PyCharm para a criação do [arquivo](https://github.com/Gabriel
 
 ### Testes
 
-O arquivo `teste.py` pode ser utilizado para fazer testes e comparar dois arquivos `CSV`.
+O programa `teste.py` pode ser utilizado para fazer testes e comparar dois arquivos `CSV` gerados pelo programa `main.py`.
 
 **O arquivo** `teste.py` **deve ser executado com parâmetros fornecidos através de argumentos em linha de comando:**
 
@@ -122,3 +122,7 @@ A aplicação apresenta algumas limitações:
   * Nesse ponto, há algumas melhorias que podem ser feitas:
     * O banco de dados possui, na coluna `Timestamp`, informação de data e hora. Uma melhoria pode ser a implementação de argumentos com data e hora para permitir períodos intraday.
     * Permitir, via parâmetros fornecidos através de argumentos em linha de comando, a alteração dos períodos das Médias Móveis Exponenciais.
+
+* Testes automatizados e mais complexos.
+  * O programa `teste.py` permite testar e comparar dois arquivos CSV desde que o usuário forneça os parâmetros como argumentos na linha de comando, ou seja, de forma manual. Uma possível melhoria é implementar uma automatização dos testes.
+  * Outros tipos de teste, como velocidade de execução.
