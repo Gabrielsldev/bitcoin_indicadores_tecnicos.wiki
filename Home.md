@@ -118,5 +118,7 @@ Os dois arquivos serão transformados em dataframes e comparados. Caso haja dive
 
 A aplicação apresenta algumas limitações:
 
-* O programa aceita como parâmetros somente **datas**.
-  * O banco de dados possui, na coluna `Timestamp`, informação de data e hora. Uma melhoria pode ser a implementação de argumentos com data e hora para permitir períodos intradia
+* O programa aceita como parâmetros somente valores de Dia de Início e Dia de Fim, como sugerido no desafio.
+  * Nesse ponto, há algumas melhorias que podem ser feitas:
+    * O banco de dados possui, na coluna `Timestamp`, informação de data e hora. Uma melhoria pode ser a implementação de argumentos com data e hora para permitir períodos intraday.
+    * Permitir, via parâmetros fornecidos através de argumentos em linha de comando, a alteração dos períodos das Médias Móveis Exponenciais.
