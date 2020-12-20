@@ -48,7 +48,7 @@
 
 Após a execução do programa, os saídas esperadas são:
 
-**Um arquivo `.ZIP` contendo um arquivo `CSV` com o seguinte formato:**
+**Um arquivo** `.ZIP` **contendo um arquivo** `CSV` **com o seguinte formato:**
 
 |timestamp|indicador-0|indicador-1|indicador-2|indicador-3|indicador-4|
 |---------|-----------|-----------|-----------|-----------|-----------|
@@ -64,4 +64,6 @@ Após a execução do programa, os saídas esperadas são:
   * **indicador-3:** Média Móvel Simples - Bandas de Bollinger
   * **indicador-4:** Banda Inferior - Bandas de Bollinger
 
-**Dois arquivos PNG com os gráficos de candlestick e os indicadores sobrepostos.**
+**Dois arquivos** `PNG` **na pasta** `images` **com os gráficos de candlestick:**
+  * Um com o indicador Médias Móveis Exponenciais.
+  * Um com o indicador Bandas de Bollinger.
