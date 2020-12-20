@@ -88,3 +88,7 @@ Foi utilizado o PyCharm para a criação do [arquivo](https://github.com/Gabriel
 
 * Foi utilizado _regular expressions_ para verificar se or argumentos estão no formato `AAAA/MM/DD` juntamente com _if statements_ para verificar se as datas escolhidas estão dentro do período fornecido pelo banco de dados.
 
+
+***
+
+### Limitações
