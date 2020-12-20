@@ -81,6 +81,8 @@ Após a execução do programa, as saídas esperadas são:
   * Um com o indicador Bandas de Bollinger.
   * Um com o indicador Nuvens de Ichimoku.
 
+**Os três gráficos devem ser plotados no navegar.**
+
 ***
 
 ### Implementação
