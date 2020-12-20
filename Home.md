@@ -47,6 +47,7 @@
 
 Após a execução do programa, os saídas esperadas são:
 * Um arquivo `CSV` com o seguinte formato:
-|timestamp|indicador-0|indicador-1|indicador-2|indicador-3|indicador-4
 
+|timestamp|indicador-0|indicador-1|indicador-2|indicador-3|indicador-4|
+|---------|-----------|-----------|-----------|-----------|-----------|
 
