@@ -81,4 +81,4 @@ Inicialmente, o código foi feito no Jupyter Notebook, por ser uma ferramenta ex
 * Foi utilizado a biblioteca `Plotly` para plotar os gráficos por ser versátil e de fácil uso para gráficos com dados financeiros.
   * Outra ferramenta excelente para plotar gráficos OHLC é o mplfinance, mas o Plotly permite interação no Jupyter Notebook, fato que pesou na escolha.
 
-Após os devidos testes, foi 
+Foi utilizado o PyCharm para a criação do [arquivo](https://github.com/Gabrielsldev/Desafio-Smarttbot/blob/main/main.py) `main.py` que pode ser executado em linha de comando com os argumentos como parâmetros.
