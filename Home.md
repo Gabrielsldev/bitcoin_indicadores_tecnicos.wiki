@@ -29,7 +29,7 @@
 `retrying==1.3.3`
 `six==1.15.0`
 
-* O usuário deve criar um ambiente virtual e instalar os pacotes listados acima a fim de que seja possível executar o programa.
+* O usuário deve criar um ambiente virtual e instalar os pacotes listados acima para que seja possível executar o programa.
 
 #### O programa deve ser executado com parâmetros fornecidos através de argumentos em linha de comando:
 
