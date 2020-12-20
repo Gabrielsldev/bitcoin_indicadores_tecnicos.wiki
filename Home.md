@@ -32,7 +32,7 @@
 
 * O usuário deve criar um ambiente virtual e instalar os pacotes listados acima para que seja possível executar o programa.
 
-#### O programa deve ser executado com parâmetros fornecidos através de argumentos em linha de comando:
+**O programa deve ser executado com parâmetros fornecidos através de argumentos em linha de comando:**
 
 `$ python main.py arg1 arg2`
 
@@ -47,7 +47,8 @@
 ### Resultados esperados
 
 Após a execução do programa, os saídas esperadas são:
-* Um arquivo `.ZIP` contendo um arquivo `CSV` com o seguinte formato:
+
+**Um arquivo `.ZIP` contendo um arquivo `CSV` com o seguinte formato:**
 
 |timestamp|indicador-0|indicador-1|indicador-2|indicador-3|indicador-4|
 |---------|-----------|-----------|-----------|-----------|-----------|
@@ -62,3 +63,5 @@ Após a execução do programa, os saídas esperadas são:
   * **indicador-2:** Banda Superior - Bandas de Bollinger
   * **indicador-3:** Média Móvel Simples - Bandas de Bollinger
   * **indicador-4:** Banda Inferior - Bandas de Bollinger
+
+**Dois arquivos PNG com os gráficos de candlestick e os indicadores sobrepostos.**
