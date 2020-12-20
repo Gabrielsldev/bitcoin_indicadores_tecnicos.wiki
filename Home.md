@@ -12,6 +12,8 @@
 
 **NOTA:** No desafio, foi indicado a utilização do arquivo `coinbaseUSD_1-min_data_2014-12-01_to_2019-01-09.csv`. Conforme histórico no Kaggle, ele foi removido na atualização de setembro de 2020, versão 3. Os dados para a formação dos candlesticks ("Open", "High", "Low" e "Close") encontram-se agora no arquivo `bitstampUSD_1-min_data_2012-01-01_to_2020-09-14.csv`, fornecido no mesmo [link](https://www.kaggle.com/mczielinski/bitcoin-historical-data/data#coinbaseUSD_1-min_data_2014-12-01_to_2019-01-09.csv). Dessa forma, **foi utilizado o arquivo** `bitstampUSD_1-min_data_2012-01-01_to_2020-09-14.csv`.
 
+***
+
 ### Instrunções de uso
 
 * É necessário fazer o [download](https://www.kaggle.com/mczielinski/bitcoin-historical-data/data#coinbaseUSD_1-min_data_2014-12-01_to_2019-01-09.csv) do arquivo `bitstampUSD_1-min_data_2012-01-01_to_2020-09-14.csv`. O arquivo possui 280Mb, ou seja, ultrapassa os 100Mb permitidos pelo Github e por isso não está no repositório.
@@ -29,8 +31,15 @@
 
 * O usuário deve criar um ambiente virtual e instalar os pacotes listados acima a fim de que seja possível executar o programa.
 
-* O programa deve ser executado com parâmetros fornecidos através de argumentos em linha de comando.
+#### O programa deve ser executado com parâmetros fornecidos através de argumentos em linha de comando:
 
+`$ python main.py arg1 arg2`
+
+* A aplicação aceita dois argumentos:
+  * **Data de Início**, no formato `AAAA/MM/DD`.
+  * **Data de Fim**, no formato `AAAA/MM/DD`.
+* É feito um teste para saber se os argumentos estão no formato indicado.
+* O banco de dados fornecido possui dados entre as datas 2012/01/01 e 2020/09/14. É feito um teste para saber se os argumentos estão dentro do período indicado.
 
 
 
