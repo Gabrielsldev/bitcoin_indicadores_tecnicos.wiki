@@ -50,4 +50,8 @@ Após a execução do programa, os saídas esperadas são:
 
 |timestamp|indicador-0|indicador-1|indicador-2|indicador-3|indicador-4|
 |---------|-----------|-----------|-----------|-----------|-----------|
+|data/hora|   .....   |   .....   |   .....   |   .....   |   .....   |
+|data/hora|   .....   |   .....   |   .....   |   .....   |   .....   |
+|data/hora|   .....   |   .....   |   .....   |   .....   |   .....   |
+|data/hora|   .....   |   .....   |   .....   |   .....   |   .....   |
 
