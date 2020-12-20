@@ -1,6 +1,7 @@
 # **Documentação Desafio-Smarttbot**
 
 ## Desafio Técnico para Desenvolvedor de Estratégias
+###### Desenvolvido por **Gabriel Sobreira Lopes**
 
 ### Descrição
 
