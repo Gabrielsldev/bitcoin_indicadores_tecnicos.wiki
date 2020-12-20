@@ -67,3 +67,10 @@ Após a execução do programa, os saídas esperadas são:
 **Dois arquivos** `PNG` **na pasta** `images` **com os gráficos de candlestick:**
   * Um com o indicador Médias Móveis Exponenciais.
   * Um com o indicador Bandas de Bollinger.
+
+***
+
+### Implementação
+
+* Foi utilizado a biblioteca `Pandas` para a manipulação dos dados.
+* Foi utilizado a biblioteca `Plotly` para plotar os gráficos por ser versátil e de fácil uso para gráficos financeiros.
